@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#040410">
+<title>ZYX · 星河圣诞夜</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div id="winter" aria-hidden="true"></div>
+<main id="scene" aria-label="送给 ZYX 的音乐圣诞树">
+  <canvas id="sky"></canvas>
+  <canvas id="tree"></canvas>
+  <canvas id="magic"></canvas>
+</main>
+<audio id="song" loop playsinline preload="auto" src="./assets/christmas.mp3"></audio>
+<div id="loading" role="status"><i>✧</i></div>
+<noscript>请把这个 HTML 文件保存到本机，用支持 JavaScript 的浏览器打开。</noscript>
+<div id="controls" hidden>
+  <div class="tools tl">
+    <button id="help" aria-label="互动说明" title="互动说明" aria-expanded="false">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.2 9a2.9 2.9 0 1 1 4.65 2.3Q12 12.45 12 14m0 3v.1"/></svg>
+    </button>
+  </div>
+  <div class="tools tr">
+    <button id="unlock" hidden>轻触开启音乐</button>
+    <button id="music-toggle" aria-label="暂停音乐" aria-pressed="true">
+      <svg viewBox="0 0 24 24"><path d="M9 17V6l11-2v11M9 10l11-2"/><ellipse cx="6" cy="17.5" rx="3" ry="2.5"/><ellipse cx="17" cy="15.5" rx="3" ry="2.5"/><path class="strike" d="m3 3 18 18"/></svg>
+    </button>
+  </div>
+  <div class="tools bl">
+    <button id="ball" aria-label="水晶球" title="水晶球" aria-pressed="false">
+      <svg viewBox="0 0 24 24"><path d="M8 17.2a8 8 0 1 1 8 0M8 17h8l2.6 4H5.4zM12 6v7m-3.5-3.5h7M10 7.5l4 4m0-4-4 4"/></svg>
+    </button>
+    <button id="snow" aria-label="切换雪量" title="切换雪量">
+      <svg viewBox="0 0 24 24"><path d="M12 2v20M9 4l3 3 3-3M9 20l3-3 3 3M3.34 7l17.32 10M3.34 17l17.32-10M3.6 10.5l3.8-1.15-.9-3.91m11 13.12-.9-3.91 3.8-1.15m-16.8 0 3.8 1.15-.9 3.91m11-13.12-.9 3.91 3.8 1.15"/></svg>
+    </button>
+  </div>
+  <div class="tools br">
+    <button id="replay" aria-label="重播开场" title="重播开场">
+      <svg viewBox="0 0 24 24"><path d="M3.7 10a8.4 8.4 0 1 1 1.7 7M3.4 4v6.2H10"/></svg>
+    </button>
+    <button id="pause" aria-label="暂停动画" title="暂停动画" aria-pressed="false">
+      <svg viewBox="0 0 24 24"><path class="pause-icon" d="M8 5v14M16 5v14" stroke-width="3.5"/><path class="play-icon" d="M7 4.5 19 12 7 19.5Z"/></svg>
+    </button>
+  </div>
+  <div id="notice" role="status" aria-live="polite"></div>
+  <section id="guide" hidden aria-label="互动说明">
+    <div class="sheet">
+      <h1>星河圣诞夜</h1>
+      <dl>
+        <dt>轻点画面</dt><dd>让树升起或落下</dd>
+        <dt>按住滑动</dt><dd>牵引一缕星尘</dd>
+        <dt>左右拖动</dt><dd>转动圣诞树</dd>
+        <dt>双指或滚轮</dt><dd>缩放画面</dd>
+        <dt>点树顶的星</dt><dd>放一场烟花</dd>
+        <dt>双击 ZYX</dt><dd>打开隐藏的祝福</dd>
+        <dt>左下角</dt><dd>水晶球和雪量</dd>
+        <dt>右下角</dt><dd>重播和暂停</dd>
+      </dl>
+      <button id="close" type="button">继续欣赏</button>
+    </div>
+  </section>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>

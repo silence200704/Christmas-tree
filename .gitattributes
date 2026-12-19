@@ -1,0 +1,12 @@
+* text=auto eol=lf
+
+# Preserve the byte-for-byte portable build and the original license notices.
+/index.html -text -diff linguist-generated=true
+/site/vendor/* linguist-vendored=true
+/site/vendor/*.min.js -diff
+/site/vendor/*.txt -text whitespace=cr-at-eol
+/site/assets/*-OFL.txt -text -whitespace
+*.png binary
+*.mp3 binary
+*.otf binary
+*.ttf binary

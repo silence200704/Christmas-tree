@@ -1,0 +1,12 @@
+{
+  "name": "zyx-christmas-tree",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node tools/build.cjs",
+    "test": "node --test tests/scene.test.js && node tools/build.cjs --check"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}
